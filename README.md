@@ -13,6 +13,7 @@ This script solves that problem: it checks for nearby Bluetooth devices and only
 - Works with any Bluetooth-enabled devices
 - Easy to configure with MAC addresses
 - **Planned features:**
+  - Return to dock immediately, if a device shows up while cleaning
   - Telegram integration for notifications
   - Cleaning status messages
   - Schedule ad-hoc/unscheduled cleanings
